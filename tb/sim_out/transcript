@@ -1,0 +1,34 @@
+# vsim -c -do "run -all; quit -f" tb_spiking_transformer_encoder_top 
+# Start time: 15:25:15 on Dec 14,2026
+# Loading work.tb_spiking_transformer_encoder_top
+# Loading work.spiking_transformer_encoder_top
+# Loading work.encoder_controller
+# Loading work.qkv_parallel_proj
+# Loading work.spiking_linear_engine
+# Loading work.linear_controller
+# Loading work.linear_pe_array
+# Loading work.linear_lif_layer
+# Loading work.spiking_attn_top
+# Loading work.attn_controller
+# Loading work.qkv_mem_bank
+# Loading work.fused_attn_pe
+# Loading work.LIF_group
+# Loading work.proj_lif
+# Loading work.circular_v_accumulator
+# Loading work.out_lif_layer
+# Loading work.spiking_wo_residual
+# Loading work.spiking_mlp_block
+# Loading work.popcount_32_to_6
+# run -all
+# Simulation started for 64 tokens (768 words)...
+# =========================================================
+# FUSE-ST Full End-to-End Spiking Transformer Encoder (64 Tokens)
+# Total Output Words Checked : 768 / 768
+# Total Mismatched Words     : 0
+# Total Clock Cycles Elapsed : 3195605
+# Final Verification Result  : PASS
+# =========================================================
+# ** Note: $finish    : ../unit_tb/spiking_transformer_encoder_top_tb.v(184)
+#    Time: 32532186 ns  Iteration: 0  Instance: /tb_spiking_transformer_encoder_top
+# End time: 16:50:38 on Dec 14,2026, Elapsed time: 1:25:23
+# Errors: 0, Warnings: 0

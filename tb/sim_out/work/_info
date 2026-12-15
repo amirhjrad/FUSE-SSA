@@ -1,0 +1,540 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+d/home/hesam/My/UT/M.Sc/Thesis/project/My_Fused_Spiking_Attn/tb
+vattn_controller
+Z0 !s110 1797249315
+!i10b 1
+!s100 TD9JcKUIHf2;>7jM4N0=60
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I@G>ObLd`W;RoeDR6jl`Ck1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 d/home/hesam/My/UT/M.Sc/Thesis/project/FUSE-ST/tb/sim_out
+w1797189258
+8../../rtl/attention/attn_controller.v
+F../../rtl/attention/attn_controller.v
+!i122 27
+Z4 L0 3 149
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1797249315.000000
+!s107 /home/hesam/My/UT/M.Sc/Thesis/project/FUSE-ST/rtl/common/attn_hyper_para.v|../unit_tb/spiking_transformer_encoder_top_tb.v|../../rtl/encoder/spiking_wo_residual.v|../../rtl/encoder/spiking_transformer_encoder_top.v|../../rtl/encoder/spiking_mlp_block.v|../../rtl/encoder/qkv_parallel_proj.v|../../rtl/encoder/encoder_controller.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_controller.v|../../rtl/attention/spiking_attn_top.v|../../rtl/attention/qkv_mem_bank.v|../../rtl/attention/popcount_32_to_6.v|../../rtl/attention/out_lif_layer.v|../../rtl/attention/fused_attn_pe.v|../../rtl/attention/circular_v_accumulator.v|../../rtl/attention/attn_controller.v|../../rtl/common/proj_lif.v|../../rtl/common/LIF_group.v|../../rtl/common/attn_hyper_para.v|
+Z7 !s90 ../../rtl/common/attn_hyper_para.v|../../rtl/common/LIF_group.v|../../rtl/common/proj_lif.v|../../rtl/attention/attn_controller.v|../../rtl/attention/circular_v_accumulator.v|../../rtl/attention/fused_attn_pe.v|../../rtl/attention/out_lif_layer.v|../../rtl/attention/popcount_32_to_6.v|../../rtl/attention/qkv_mem_bank.v|../../rtl/attention/spiking_attn_top.v|../../rtl/linear/linear_controller.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/encoder/encoder_controller.v|../../rtl/encoder/qkv_parallel_proj.v|../../rtl/encoder/spiking_mlp_block.v|../../rtl/encoder/spiking_transformer_encoder_top.v|../../rtl/encoder/spiking_wo_residual.v|../unit_tb/spiking_transformer_encoder_top_tb.v|
+!i113 1
+Z8 tCvgOpt 0
+vcircular_v_accumulator
+R0
+!i10b 1
+!s100 8`Qg?fmCN6jP=l]kIKPLo3
+R1
+I5OIo5SSVJa^XXWVEWXY?:0
+R2
+R3
+w1797189361
+8../../rtl/attention/circular_v_accumulator.v
+F../../rtl/attention/circular_v_accumulator.v
+!i122 27
+L0 3 96
+R5
+r1
+!s85 0
+31
+R6
+Z9 !s107 /home/hesam/My/UT/M.Sc/Thesis/project/FUSE-ST/rtl/common/attn_hyper_para.v|../unit_tb/spiking_transformer_encoder_top_tb.v|../../rtl/encoder/spiking_wo_residual.v|../../rtl/encoder/spiking_transformer_encoder_top.v|../../rtl/encoder/spiking_mlp_block.v|../../rtl/encoder/qkv_parallel_proj.v|../../rtl/encoder/encoder_controller.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_controller.v|../../rtl/attention/spiking_attn_top.v|../../rtl/attention/qkv_mem_bank.v|../../rtl/attention/popcount_32_to_6.v|../../rtl/attention/out_lif_layer.v|../../rtl/attention/fused_attn_pe.v|../../rtl/attention/circular_v_accumulator.v|../../rtl/attention/attn_controller.v|../../rtl/common/proj_lif.v|../../rtl/common/LIF_group.v|../../rtl/common/attn_hyper_para.v|
+R7
+!i113 1
+R8
+vencoder_controller
+R0
+!i10b 1
+!s100 cb]]?3?Q5bL0UI0GXf_hB0
+R1
+I6Xh;0A@nPY7aNlkmoABoL2
+R2
+R3
+w1797179968
+8../../rtl/encoder/encoder_controller.v
+F../../rtl/encoder/encoder_controller.v
+!i122 27
+L0 3 94
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vencoder_mem_subsystem
+!s110 1797159940
+!i10b 1
+!s100 TTmISG]PEK1:@DYXl4cg32
+R1
+IA3A1F^izY<n;4K6SoindW2
+R2
+R3
+w1797159871
+8../../rtl/encoder/encoder_mem_subsystem.v
+F../../rtl/encoder/encoder_mem_subsystem.v
+!i122 9
+R4
+R5
+r1
+!s85 0
+31
+!s108 1797159940.000000
+!s107 /home/hesam/My/UT/M.Sc/Thesis/project/FUSE-ST/rtl/common/attn_hyper_para.v|../../rtl/encoder/spiking_transformer_encoder_top.v|../../rtl/encoder/encoder_mem_subsystem.v|../../rtl/encoder/encoder_controller.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_controller.v|../../rtl/attention/spiking_attn_top.v|../../rtl/attention/qkv_mem_bank.v|../../rtl/attention/popcount_32_to_6.v|../../rtl/attention/out_lif_layer.v|../../rtl/attention/fused_attn_pe.v|../../rtl/attention/circular_v_accumulator.v|../../rtl/attention/attn_controller.v|../../rtl/common/proj_lif.v|../../rtl/common/LIF_group.v|../../rtl/common/attn_hyper_para.v|
+!s90 ../../rtl/common/attn_hyper_para.v|../../rtl/common/LIF_group.v|../../rtl/common/proj_lif.v|../../rtl/attention/attn_controller.v|../../rtl/attention/circular_v_accumulator.v|../../rtl/attention/fused_attn_pe.v|../../rtl/attention/out_lif_layer.v|../../rtl/attention/popcount_32_to_6.v|../../rtl/attention/qkv_mem_bank.v|../../rtl/attention/spiking_attn_top.v|../../rtl/linear/linear_controller.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/encoder/encoder_controller.v|../../rtl/encoder/encoder_mem_subsystem.v|../../rtl/encoder/spiking_transformer_encoder_top.v|
+!i113 1
+R8
+vfused_attn_pe
+R0
+!i10b 1
+!s100 U@N?jE[7eTB@eiG8]cD^13
+R1
+I4Wn4PVmgDRXOLHFWTjQkC2
+R2
+R3
+Z10 w1796975209
+8../../rtl/attention/fused_attn_pe.v
+F../../rtl/attention/fused_attn_pe.v
+!i122 27
+L0 3 68
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vLIF_group
+R0
+!i10b 1
+!s100 11BP`T9m>WEl:0b=L[3WV1
+R1
+I]YVE2ULo8eCS6Qcn<iRmI2
+R2
+R3
+R10
+8../../rtl/common/LIF_group.v
+F../../rtl/common/LIF_group.v
+!i122 27
+L0 3 128
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+n@l@i@f_group
+vlinear_controller
+R0
+!i10b 1
+!s100 Y;T7NG7gl``2e?i2AI@fo0
+R1
+I>X3jjKC[i3miLAj2WK32:2
+R2
+R3
+w1797246749
+8../../rtl/linear/linear_controller.v
+F../../rtl/linear/linear_controller.v
+!i122 27
+L0 3 152
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vlinear_lif_layer
+R0
+!i10b 1
+!s100 _T?Do>Md_VbZGmZeT>oN[0
+R1
+Ij3dd=k5zBM@dcL43c=:4c0
+R2
+R3
+R10
+8../../rtl/linear/linear_lif_layer.v
+F../../rtl/linear/linear_lif_layer.v
+!i122 27
+L0 3 45
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vlinear_pe_array
+R0
+!i10b 1
+!s100 :4cmS4H8>N;:OoVDLKX=M0
+R1
+IUl4@3VUT8MCZBc<@^Je8d0
+R2
+R3
+R10
+8../../rtl/linear/linear_pe_array.v
+F../../rtl/linear/linear_pe_array.v
+!i122 27
+L0 3 43
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vout_lif_layer
+R0
+!i10b 1
+!s100 6K[:m:eGU]__HDM_UWU561
+R1
+I3:Izf?T=HSU>AV`K_`Ddb2
+R2
+R3
+R10
+8../../rtl/attention/out_lif_layer.v
+F../../rtl/attention/out_lif_layer.v
+!i122 27
+L0 3 53
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vpopcount_32_to_6
+R0
+!i10b 1
+!s100 6oj=ZWiXZn39i2mYf^>^Z0
+R1
+IfUZz=kPdRTPzCizi^FbU<0
+R2
+R3
+R10
+8../../rtl/attention/popcount_32_to_6.v
+F../../rtl/attention/popcount_32_to_6.v
+!i122 27
+L0 4 43
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vproj_lif
+R0
+!i10b 1
+!s100 jJX?j0NA>`aB45HBSbPPc2
+R1
+I_7=<F=z6cUi2f=OQQ9lW52
+R2
+R3
+R10
+8../../rtl/common/proj_lif.v
+F../../rtl/common/proj_lif.v
+!i122 27
+L0 5 52
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vqkv_mem_bank
+R0
+!i10b 1
+!s100 69d?FRPiTfe>W>iM9Kz6i0
+R1
+IUifbiPCNHi]>^ND3Jb]6E3
+R2
+R3
+w1797189266
+8../../rtl/attention/qkv_mem_bank.v
+F../../rtl/attention/qkv_mem_bank.v
+!i122 27
+L0 3 41
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vqkv_parallel_proj
+R0
+!i10b 1
+!s100 e`XZZK@nh]BhWh;m6Ec:?0
+R1
+IGQE1k[KD[J_UbZ7z8Ja::3
+R2
+R3
+w1797247684
+8../../rtl/encoder/qkv_parallel_proj.v
+F../../rtl/encoder/qkv_parallel_proj.v
+!i122 27
+L0 3 150
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vspiking_attn_top
+R0
+!i10b 1
+!s100 6[ZY;fz7;78_:KmO84FCP1
+R1
+IFFeZ`hckzQdealhhjiA7P0
+R2
+R3
+w1797189386
+8../../rtl/attention/spiking_attn_top.v
+F../../rtl/attention/spiking_attn_top.v
+!i122 27
+L0 3 124
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vspiking_linear_engine
+R0
+!i10b 1
+!s100 lekKKC]ZQ2j?zPo2SOdJA1
+R1
+I??>QFi16AmiV^@jDARPo[3
+R2
+R3
+w1797179881
+8../../rtl/linear/spiking_linear_engine.v
+F../../rtl/linear/spiking_linear_engine.v
+!i122 27
+L0 3 78
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vspiking_mlp_block
+R0
+!i10b 1
+!s100 0=M]ZW>Kc3:;3:^FU1U:a2
+R1
+I<5NaLK5<VTf]?Th<oGQZJ2
+R2
+R3
+w1797247760
+8../../rtl/encoder/spiking_mlp_block.v
+F../../rtl/encoder/spiking_mlp_block.v
+!i122 27
+L0 3 176
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vspiking_transformer_encoder_top
+R0
+!i10b 1
+!s100 @iUG9bCaLj4K4^TJ1dh5b3
+R1
+Ie]gG6Z^HJc3ncHnJe:bgJ1
+R2
+R3
+w1797189117
+8../../rtl/encoder/spiking_transformer_encoder_top.v
+F../../rtl/encoder/spiking_transformer_encoder_top.v
+!i122 27
+L0 3 211
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vspiking_wo_residual
+R0
+!i10b 1
+!s100 zfRminDg:MlBe7LNYkfM20
+R1
+IUfD7M0E;>T4;S<_NaQ1mf1
+R2
+R3
+w1797247732
+8../../rtl/encoder/spiking_wo_residual.v
+F../../rtl/encoder/spiking_wo_residual.v
+!i122 27
+R4
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vtb_qkv_parallel_proj
+!s110 1797247767
+!i10b 1
+!s100 Eb]_I<6Wa^RPi9;h:8k=>0
+R1
+IWahJeGA]c<RZOYRLc[U1m1
+R2
+R3
+w1797247497
+8../unit_tb/qkv_parallel_proj_tb.v
+F../unit_tb/qkv_parallel_proj_tb.v
+!i122 23
+L0 4 98
+R5
+r1
+!s85 0
+31
+!s108 1797247767.000000
+!s107 /home/hesam/My/UT/M.Sc/Thesis/project/FUSE-ST/rtl/common/attn_hyper_para.v|../unit_tb/qkv_parallel_proj_tb.v|../../rtl/encoder/qkv_parallel_proj.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_controller.v|../../rtl/common/proj_lif.v|../../rtl/common/LIF_group.v|../../rtl/common/attn_hyper_para.v|
+!s90 ../../rtl/common/attn_hyper_para.v|../../rtl/common/LIF_group.v|../../rtl/common/proj_lif.v|../../rtl/linear/linear_controller.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/encoder/qkv_parallel_proj.v|../unit_tb/qkv_parallel_proj_tb.v|
+!i113 1
+R8
+vtb_spiking_linear_engine
+!s110 1797159227
+!i10b 1
+!s100 n261dY42kl3eiJ5VznB`13
+R1
+II_a:XCN1bfD;_0]Fm]A_C2
+R2
+R3
+w1797159224
+8../unit_tb/spiking_linear_engine_tb.v
+F../unit_tb/spiking_linear_engine_tb.v
+!i122 8
+L0 4 99
+R5
+r1
+!s85 0
+31
+!s108 1797159227.000000
+!s107 /home/hesam/My/UT/M.Sc/Thesis/project/FUSE-ST/rtl/common/attn_hyper_para.v|../unit_tb/spiking_linear_engine_tb.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_controller.v|../../rtl/common/LIF_group.v|../../rtl/common/proj_lif.v|
+!s90 ../../rtl/common/proj_lif.v|../../rtl/common/LIF_group.v|../../rtl/linear/linear_controller.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/spiking_linear_engine.v|../unit_tb/spiking_linear_engine_tb.v|
+!i113 1
+R8
+vtb_spiking_mlp_block
+!s110 1797247807
+!i10b 1
+!s100 :RoIAYaG5QRZC4mXTT2OL0
+R1
+I;WS1C<ed@R<mcGiff8mLN0
+R2
+R3
+w1797247536
+8../unit_tb/spiking_mlp_block_tb.v
+F../unit_tb/spiking_mlp_block_tb.v
+!i122 25
+L0 4 89
+R5
+r1
+!s85 0
+31
+!s108 1797247807.000000
+!s107 /home/hesam/My/UT/M.Sc/Thesis/project/FUSE-ST/rtl/common/attn_hyper_para.v|../unit_tb/spiking_mlp_block_tb.v|../../rtl/encoder/spiking_mlp_block.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_controller.v|../../rtl/common/proj_lif.v|../../rtl/common/LIF_group.v|../../rtl/common/attn_hyper_para.v|
+!s90 ../../rtl/common/attn_hyper_para.v|../../rtl/common/LIF_group.v|../../rtl/common/proj_lif.v|../../rtl/linear/linear_controller.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/encoder/spiking_mlp_block.v|../unit_tb/spiking_mlp_block_tb.v|
+!i113 1
+R8
+vtb_spiking_transformer_encoder_top
+R0
+!i10b 1
+!s100 _DkQkkc5PFUQZBg4UOe5b2
+R1
+Ie4P;07MBQ3kJhC3fSE_?>2
+R2
+R3
+w1797249243
+8../unit_tb/spiking_transformer_encoder_top_tb.v
+F../unit_tb/spiking_transformer_encoder_top_tb.v
+!i122 27
+L0 4 184
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vtb_spiking_wo_residual
+!s110 1797247789
+!i10b 1
+!s100 l4Ie=6Q^:OJ9RFXND]HOV0
+R1
+IeX>;dLzF3:MB0<]E9C04Y2
+R2
+R3
+w1797247504
+8../unit_tb/spiking_wo_residual_tb.v
+F../unit_tb/spiking_wo_residual_tb.v
+!i122 24
+L0 4 103
+R5
+r1
+!s85 0
+31
+!s108 1797247789.000000
+!s107 /home/hesam/My/UT/M.Sc/Thesis/project/FUSE-ST/rtl/common/attn_hyper_para.v|../unit_tb/spiking_wo_residual_tb.v|../../rtl/encoder/spiking_wo_residual.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_controller.v|../../rtl/common/proj_lif.v|../../rtl/common/LIF_group.v|../../rtl/common/attn_hyper_para.v|
+!s90 ../../rtl/common/attn_hyper_para.v|../../rtl/common/LIF_group.v|../../rtl/common/proj_lif.v|../../rtl/linear/linear_controller.v|../../rtl/linear/linear_lif_layer.v|../../rtl/linear/linear_pe_array.v|../../rtl/linear/spiking_linear_engine.v|../../rtl/encoder/spiking_wo_residual.v|../unit_tb/spiking_wo_residual_tb.v|
+!i113 1
+R8
