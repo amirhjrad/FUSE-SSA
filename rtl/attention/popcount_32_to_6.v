@@ -22,11 +22,14 @@ module popcount_32_to_6 (
                 stage1_sum[j] <= 4'd0;
         end else begin
             stage1_valid <= i_valid;
-            for (j = 0; j < 4; j = j + 1) begin
-                stage1_sum[j] <= i_spikes_32[j*8 + 0] + i_spikes_32[j*8 + 1] +
-                                 i_spikes_32[j*8 + 2] + i_spikes_32[j*8 + 3] +
-                                 i_spikes_32[j*8 + 4] + i_spikes_32[j*8 + 5] +
-                                 i_spikes_32[j*8 + 6] + i_spikes_32[j*8 + 7];
+            // True Clock-Enable (CE): update registers only when i_valid is high
+            if (i_valid) begin
+                for (j = 0; j < 4; j = j + 1) begin
+                    stage1_sum[j] <= i_spikes_32[j*8 + 0] + i_spikes_32[j*8 + 1] +
+                                     i_spikes_32[j*8 + 2] + i_spikes_32[j*8 + 3] +
+                                     i_spikes_32[j*8 + 4] + i_spikes_32[j*8 + 5] +
+                                     i_spikes_32[j*8 + 6] + i_spikes_32[j*8 + 7];
+                end
             end
         end
     end
@@ -37,9 +40,12 @@ module popcount_32_to_6 (
             o_popcount <= 6'd0;
             o_valid    <= 1'b0;
         end else begin
-            o_valid    <= stage1_valid;
-            o_popcount <= {2'b00, stage1_sum[0]} + {2'b00, stage1_sum[1]} +
-                          {2'b00, stage1_sum[2]} + {2'b00, stage1_sum[3]};
+            o_valid <= stage1_valid;
+            // True Clock-Enable (CE): update output register only when stage1_valid is high
+            if (stage1_valid) begin
+                o_popcount <= {2'b00, stage1_sum[0]} + {2'b00, stage1_sum[1]} +
+                              {2'b00, stage1_sum[2]} + {2'b00, stage1_sum[3]};
+            end
         end
     end
 
